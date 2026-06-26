@@ -1,0 +1,10 @@
+Welcome to Password Generator!
+--- Quick Strong Password ---
+Generated Password: K#9mP$xL2@nQw&5r
+Length: 16 characters
+Strength: Very Strong
+
+--- 3 Generated Passwords (Length: 12) ---
+1. Kj#9Lm$2Np@4
+2. Wx!8Yz%3Ab^5
+3. Pq@7Rs#1Tu$9
